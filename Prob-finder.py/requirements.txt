@@ -1,0 +1,17 @@
+# Core app dependencies
+numpy
+pandas
+scipy
+streamlit
+plotly
+
+# Data/API dependencies
+requests
+py-clob-client
+websocket-client
+certifi
+yfinance
+
+# CLI/tests
+rich
+pytest

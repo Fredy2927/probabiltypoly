@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polymarket CLOB Docs"
+  short_description: "Reference Polymarket CLOB docs and auth/methods/openapi details"
+  default_prompt: "Use Polymarket CLOB references to answer API questions and generate correct client or REST examples."

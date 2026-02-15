@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "288f3724-e60d-4b82-b43c-790d233de0cf",
+    "label": "nflx-above-on-february-20-2026",
+    "url": "https://polymarket.com/event/nflx-above-on-february-20-2026",
+    "iv_inputs": {
+      "0x0a3b3d254b24d1d2084c7c7cd5e1553a8be6e5e621b790cea2afeb0697dbad19": 44.0,
+      "0x446479034b1e058cd842912b123ae25c69bc83400d1d03b789ab81491cac2c2f": 33.0
+    },
+    "iv_by_strike": {
+      "70": 44.0,
+      "80": 33.0
+    },
+    "gamma_snapshot": {
+      "event_title": "Will Netflix (NFLX) finish week of February 16 above___?",
+      "event_slug": "nflx-above-on-february-20-2026",
+      "raw_url": "https://polymarket.com/event/nflx-above-on-february-20-2026",
+      "parsed_url": {
+        "event_slug": "nflx-above-on-february-20-2026",
+        "market_slug": null,
+        "market_id": null,
+        "raw_url": "https://polymarket.com/event/nflx-above-on-february-20-2026"
+      },
+      "markets": [
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $20?",
+          "condition_id": "0xf7cc8d4c89288972d58ec15de5dd3b1378238f71cae74cf3cb1556ea7bcf1a67",
+          "tokens": [
+            {
+              "token_id": "50989952697319422543237610099908561323153314620512455645056307538242795099690",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "85573696633690690482257136491076977361610626311123239480218137126312825328285",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.9985,
+          "no_price": 0.0015,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 2388.26635,
+          "liquidity": 2438.94004,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 20.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $20?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $30?",
+          "condition_id": "0x8d70b80e601b57f3b2e7fa9b04fd54bb33a9e1cf5b4f9e13ee2d3164026c242f",
+          "tokens": [
+            {
+              "token_id": "24088507240810268648976857360981808500914789348443126264270094623558634448685",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "24047089994747446164609397247958334323806973890009248450562303968692574098462",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.998,
+          "no_price": 0.002,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 1234.0435,
+          "liquidity": 5676.1124,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 30.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $30?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $40?",
+          "condition_id": "0x94eaa31473744beb108c3233dd50dad3057d884f4e1a1d704c93c9e186e762ac",
+          "tokens": [
+            {
+              "token_id": "93294340905824757945926717487268987338526845451106791647373462460740762372905",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "100935432744958979180107987452961954953609234659227602641475630268217159210897",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.997,
+          "no_price": 0.003,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 555.886,
+          "liquidity": 1962.5804,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 40.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $40?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $50?",
+          "condition_id": "0x7be7bbc536b34729c3f2bd41af51902d0a93151ed6069d7705fc3aa73c9d4cd8",
+          "tokens": [
+            {
+              "token_id": "21600115045963483661068814536713073876579497944278201859927165545476717862548",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "8383882936939605138112507744088822532076080226302706144871168345586707587673",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.995,
+          "no_price": 0.005,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 647.281,
+          "liquidity": 1755.05301,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 50.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $50?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $60?",
+          "condition_id": "0xfa1ab7f72572866e5dc28e6b4b48b2717ca9c313f76f78e0c67fc22d9e36b3b2",
+          "tokens": [
+            {
+              "token_id": "112340339911253847753472836441580842424506674995618390582383574914899518622744",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "8244697062244058519977660192502267632708573095243073782945078828219638967117",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.982,
+          "no_price": 0.018,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 291.47665,
+          "liquidity": 2112.63266,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 60.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $60?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $70?",
+          "condition_id": "0x0a3b3d254b24d1d2084c7c7cd5e1553a8be6e5e621b790cea2afeb0697dbad19",
+          "tokens": [
+            {
+              "token_id": "15418586569742974871962938570423052860346947625835854414545828204142239260368",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "89776788627490241775299748558057835493765736689146121139913787872663103575007",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.885,
+          "no_price": 0.115,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 2390.1932,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 70.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $70?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $80?",
+          "condition_id": "0x446479034b1e058cd842912b123ae25c69bc83400d1d03b789ab81491cac2c2f",
+          "tokens": [
+            {
+              "token_id": "106179108440684441039817791710020467445641104427172226706899233187721302289725",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "113960256113828728096550538925631177361760575065856250005355433786640417480570",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.455,
+          "no_price": 0.545,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 16771.226056,
+          "liquidity": 61.244,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 80.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $80?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $90?",
+          "condition_id": "0xc0fbd1530344eaa4e4d17cd50de3a09ffe5a884a2144a2b9cb57e753aeb8b02a",
+          "tokens": [
+            {
+              "token_id": "83328397719907267927973178729638648152954241901803383593495610489491056322187",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "49826061269546050980925285729024413852826623703367489073218423787726567671482",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.055,
+          "no_price": 0.945,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 2049.4937,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 90.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $90?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $100?",
+          "condition_id": "0xeca081aa0deb408590e3a8ddd5dc0405bdf7c9d419d42c08ed0a256c103cda95",
+          "tokens": [
+            {
+              "token_id": "76548254835562379608423367041782069638380127303080012878765803063841424079344",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "106056017747759109304940773152829425649820312914993520589906905160451985581488",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.0355,
+          "no_price": 0.9645,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 570.0,
+          "liquidity": 1879.16323,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 100.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $100?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $110?",
+          "condition_id": "0x5cd6ab284a60f6795e5103460aaa05989e5b060399bae49d0453a7fc3ea3980f",
+          "tokens": [
+            {
+              "token_id": "19224516506238249052633854803982795558223404903850793461577012881055496094516",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "81283779135335694221862906572229788749169991437139569162738980174186529549010",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.037,
+          "no_price": 0.963,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 857.46,
+          "liquidity": 2053.38826,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 110.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $110?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $120?",
+          "condition_id": "0x5a058aa725649d5f3e9540f143c3b81723a4bb1c6b14c336ac2eddb53f8a7174",
+          "tokens": [
+            {
+              "token_id": "112236415396826696834568625069968279108653140461562009799014384923959084388356",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "95212888388066426058742201729921877402950584293121653747269151667381463652728",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.005,
+          "no_price": 0.995,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 414.16725,
+          "liquidity": 2289.72341,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 120.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $120?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $130?",
+          "condition_id": "0x73ec02dd8d724d2c396db9c2b7f2b4b6f0202c1888618d19ece086c9a7d72ac2",
+          "tokens": [
+            {
+              "token_id": "18475613738106543945905108368159613003534506154319593802715924168459268715164",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "108493793260007880758884055788356094926513583215360702862536278135680402243495",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.0035,
+          "no_price": 0.9965,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 757.41,
+          "liquidity": 1885.91564,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 130.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $130?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Netflix (NFLX) finish week of February 16 above $140?",
+          "condition_id": "0xa8f798f7ec0f2c1f81c5a2c8e2823fddc8aabc4af891dccf951ddc9a681e69ea",
+          "tokens": [
+            {
+              "token_id": "103692254798533804031799438654678576473937991092900471261048355810654045011336",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "42950535877617472799319232821440527002916410298570695334734544041919459197396",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.0025,
+          "no_price": 0.9975,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 1996.668833,
+          "liquidity": 2272.23425,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 140.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Netflix (NFLX) finish week of February 16 above $140?",
+            "parse_success": true
+          }
+        }
+      ],
+      "saved_at": "2026-02-14T16:05:33Z"
+    },
+    "asset_ticker": "NFLX",
+    "max_distance_pct": 15,
+    "last_used": "2026-02-15T08:17:30",
+    "created": "2026-02-14T17:05:33"
+  },
+  {
+    "id": "cc6bc668-cad4-4a91-ab9d-6cf223af59c6",
+    "label": "aapl-above-on-february-20-2026",
+    "url": "https://polymarket.com/event/aapl-above-on-february-20-2026",
+    "iv_inputs": {
+      "0xf67b31b921678d21b6487fd6231c5dc9f90d31db1209825faff9ea8e06255aee": 46.1,
+      "0x58ff2b11d36c48f08b6b3a6756fda967de1e0a473fcbeece5101fe7364cae45c": 41.1,
+      "0xb3d44839a0c920a8afc919f5d1f8c3b5c88f54647178bdc00c8533655d15b4a3": 37.0,
+      "0xfe590c4c3a9d8bed5ec790f20ec18e89096045fbdfe0fdbfbe8ceb9cf6bc2792": 32.1,
+      "0x811db2320fac096feca1139825cecbe8057754183bdc89eb888ca3525c26d093": 28.1,
+      "0xd40c6ccabf1483d5295cc747b02c0f78f31ed3f94bb59c52eed319684bf66c3b": 25.0,
+      "0xfe97fcc720c82e63addb26633a8be7b5931651c7c8659b0c0dbdb70d10ab3881": 37.1,
+      "0x5d405e929929ada26c85c7b4002cc0ae02d416fe4a149a05a10e21619e04c1f7": 24.1,
+      "0x9e4d189e946cd9e12973ca5a9912d73e601fca3d0331e6c8c55d5ab15311d469": 26.0,
+      "0xee5732125c2d4adc0635329287775e5ec946323bc8970182d518376e0c1e9a2d": 26.1,
+      "0xdb403e3a187fc14982793f671c6389473828d53ce1a337a281c99ec4a345869e": 29.1,
+      "0xd7e6f1a7fb144a2a2a4a073c684564dc770dad4bbf53597288e83a65d0ef57c5": 33.0,
+      "0x666204028d534f1f9d495849e3cab86da7dc278e175f1df437cb97ffa90cd95e": 38.0
+    },
+    "iv_by_strike": {
+      "230": 46.1,
+      "235": 41.1,
+      "240": 37.0,
+      "245": 32.1,
+      "250": 28.1,
+      "255": 24.1,
+      "260": 26.0,
+      "265": 25.0,
+      "270": 26.1,
+      "275": 29.1,
+      "280": 33.0,
+      "285": 38.0,
+      "290": 37.1
+    },
+    "gamma_snapshot": {
+      "event_title": "Will Apple (AAPL) finish week of February 16 above___?",
+      "event_slug": "aapl-above-on-february-20-2026",
+      "raw_url": "https://polymarket.com/event/aapl-above-on-february-20-2026",
+      "parsed_url": {
+        "event_slug": "aapl-above-on-february-20-2026",
+        "market_slug": null,
+        "market_id": null,
+        "raw_url": "https://polymarket.com/event/aapl-above-on-february-20-2026"
+      },
+      "markets": [
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $230?",
+          "condition_id": "0xf67b31b921678d21b6487fd6231c5dc9f90d31db1209825faff9ea8e06255aee",
+          "tokens": [
+            {
+              "token_id": "21458983253139530880423678520180554424823902967517344198865465700301447790289",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "18279748843016901412324323468263651733147688715383338834361715992343443012340",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.935,
+          "no_price": 0.065,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 128.99,
+          "liquidity": 2798.8512,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 230.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $230?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $235?",
+          "condition_id": "0x58ff2b11d36c48f08b6b3a6756fda967de1e0a473fcbeece5101fe7364cae45c",
+          "tokens": [
+            {
+              "token_id": "100832601658004820471486370802051993430561237420800138650910966319467342140841",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "78273346009266289251406605118461251620226458489770728700114894665228818302298",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.825,
+          "no_price": 0.175,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1538.6762,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 235.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $235?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $240?",
+          "condition_id": "0xb3d44839a0c920a8afc919f5d1f8c3b5c88f54647178bdc00c8533655d15b4a3",
+          "tokens": [
+            {
+              "token_id": "13278683866697873904644960255274879987782786824404053324977195116352512330615",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "46342103281740274131575600347920740333762770715909024066351726025143818199483",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.76,
+          "no_price": 0.24,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 848.7825,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 240.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $240?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $245?",
+          "condition_id": "0xfe590c4c3a9d8bed5ec790f20ec18e89096045fbdfe0fdbfbe8ceb9cf6bc2792",
+          "tokens": [
+            {
+              "token_id": "6060069142049339672530550290984289383541729586537496706223897848638568626112",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "20911553783597466654578263960807674132546923567332102957453894406793701788475",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.71,
+          "no_price": 0.29,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 897.5858,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 245.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $245?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $250?",
+          "condition_id": "0x811db2320fac096feca1139825cecbe8057754183bdc89eb888ca3525c26d093",
+          "tokens": [
+            {
+              "token_id": "14488249423596292896450353593560750749866747887708493204590956845152665432636",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "105117085602879785952146973899511906004055636950972856946811765289470736297353",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.635,
+          "no_price": 0.365,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 662.5663,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 250.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $250?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $265?",
+          "condition_id": "0xd40c6ccabf1483d5295cc747b02c0f78f31ed3f94bb59c52eed319684bf66c3b",
+          "tokens": [
+            {
+              "token_id": "25633809360787897732977563052283061716831270290019244509088242885649099714688",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "110460319960330107858355159610684127925041607309036201537293556289516661375430",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.29,
+          "no_price": 0.71,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 897.7126,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 265.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $265?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $290?",
+          "condition_id": "0xfe97fcc720c82e63addb26633a8be7b5931651c7c8659b0c0dbdb70d10ab3881",
+          "tokens": [
+            {
+              "token_id": "115567884808678705159537658588075859696627822535768096234428652437546380335316",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "50060210313395216664974256280835179017130562285653812564057225558618508318590",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.067,
+          "no_price": 0.933,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 1039.23,
+          "liquidity": 1882.61374,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 290.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $290?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $255?",
+          "condition_id": "0x5d405e929929ada26c85c7b4002cc0ae02d416fe4a149a05a10e21619e04c1f7",
+          "tokens": [
+            {
+              "token_id": "88804921240617358151006440465841309090012561470550970511740004481731019574842",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "30459417678888197785819069686780380390078115284069174517445552573204185953809",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.51,
+          "no_price": 0.49,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 688.8693,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 255.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $255?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $260?",
+          "condition_id": "0x9e4d189e946cd9e12973ca5a9912d73e601fca3d0331e6c8c55d5ab15311d469",
+          "tokens": [
+            {
+              "token_id": "13208839410249896303351950681356234617430708697786751779581009681093967593480",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "103400297798107590660651472036323905660015050716681614701603609331295638879987",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.515,
+          "no_price": 0.485,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1302.7257,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 260.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $260?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $270?",
+          "condition_id": "0xee5732125c2d4adc0635329287775e5ec946323bc8970182d518376e0c1e9a2d",
+          "tokens": [
+            {
+              "token_id": "21985005544654626878106929977575574460966206297686326997443470144576400150669",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "82239998474342414841648599379025911925099618948596018529291944009418132978178",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.205,
+          "no_price": 0.795,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1494.6714,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 270.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $270?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $275?",
+          "condition_id": "0xdb403e3a187fc14982793f671c6389473828d53ce1a337a281c99ec4a345869e",
+          "tokens": [
+            {
+              "token_id": "17265861446983972425960677213341844077120671065673532285147047545358386399339",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "21835671591683662659867476231665458690533289979683931857175413459979295487806",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.165,
+          "no_price": 0.835,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1579.6985,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 275.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $275?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $280?",
+          "condition_id": "0xd7e6f1a7fb144a2a2a4a073c684564dc770dad4bbf53597288e83a65d0ef57c5",
+          "tokens": [
+            {
+              "token_id": "12971265789710758596177172331390250244779044012085215509173885232823698118640",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "538025546843877984198651929569750751651520825561508935309079112409461734428",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.135,
+          "no_price": 0.865,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 27.0,
+          "liquidity": 2058.3647,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 280.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $280?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Apple (AAPL) finish week of February 16 above $285?",
+          "condition_id": "0x666204028d534f1f9d495849e3cab86da7dc278e175f1df437cb97ffa90cd95e",
+          "tokens": [
+            {
+              "token_id": "1379833325628214266272218017717937306240898206989780245786005138187700227779",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "66873345471149371759067361297639296881942085891079636369147834201402168080523",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.0855,
+          "no_price": 0.9145,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 320.65,
+          "liquidity": 2304.37912,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 285.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Apple (AAPL) finish week of February 16 above $285?",
+            "parse_success": true
+          }
+        }
+      ],
+      "saved_at": "2026-02-14T17:33:29Z"
+    },
+    "asset_ticker": "AAPL",
+    "max_distance_pct": 15,
+    "last_used": "2026-02-15T08:09:36",
+    "created": "2026-02-14T18:33:29"
+  },
+  {
+    "id": "3a8144b5-bab3-4164-9c56-6aede2abc88f",
+    "label": "amzn-above-on-february-20-2026",
+    "url": "https://polymarket.com/event/amzn-above-on-february-20-2026",
+    "iv_inputs": {
+      "0x96f5e0180fb206f0b2559effc5587826b4cba486680699581c2e0fbfa3bc8b3d": 27.1,
+      "0x9fd62d661119fe04494b876ea8d7567ee90d56f16e723d808d832257e4408772": 26.1,
+      "0x4ad605fc2a3e20efd687537856bc9c04e12d4fb84fdc839f206a927a334946a7": 29.1,
+      "0xe1050c610dad52213063d79a23f461ef44f91fee1cae2d4810573ce3aa39d253": 34.0,
+      "0x599943274e761506082861a00539eadbed6a2fd1d96d3c835211ca420208fbf0": 40.0,
+      "0x4b1679c727527d1fcdd8efc0c40c990e618749425e0d812ac4645bd5b0460ed0": 11.15,
+      "0xe6c68f9b2026b741b9f455fdb9d9685de3826b8554ef8e8d67fbbe614fdbe08b": 56.0,
+      "0xf6cfe2603d9b8b03795a37f673a35c6c7975a72539bd8937832ae26f04eee0e3": 49.1,
+      "0x758c262a060659934a2c3e3131d706270e3652852020cce567fd234ec1745736": 43.0,
+      "0x77da797c4d509d1101d2c2341b5182e3c01966119245e7aad4ac205158376d6d": 37.1,
+      "0x0f7e4dcd9cee592b57329f60b7a75e9fd2be36c3762949cc6d6785d45834675f": 32.1,
+      "0xbce0c157c423d94b1e5be3a6ae0adaf780ee508e7fc166ac2d60220c68aeafef": 29.1
+    },
+    "iv_by_strike": {
+      "170": 56.0,
+      "175": 49.1,
+      "180": 43.0,
+      "185": 37.1,
+      "190": 32.1,
+      "195": 29.1,
+      "200": 27.1,
+      "205": 26.1,
+      "210": 29.1,
+      "215": 34.0,
+      "220": 40.0,
+      "225": 11.15
+    },
+    "gamma_snapshot": {
+      "event_title": "Will Amazon (AMZN) finish week of February 16 above___?",
+      "event_slug": "amzn-above-on-february-20-2026",
+      "raw_url": "https://polymarket.com/event/amzn-above-on-february-20-2026",
+      "parsed_url": {
+        "event_slug": "amzn-above-on-february-20-2026",
+        "market_slug": null,
+        "market_id": null,
+        "raw_url": "https://polymarket.com/event/amzn-above-on-february-20-2026"
+      },
+      "markets": [
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $200?",
+          "condition_id": "0x96f5e0180fb206f0b2559effc5587826b4cba486680699581c2e0fbfa3bc8b3d",
+          "tokens": [
+            {
+              "token_id": "55001731425363858341252727564886660623606511009648149021295047634331801348485",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "20030889997103486715311200523411125396883012135929149792957839142139191426415",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.455,
+          "no_price": 0.545,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 739.8616,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 200.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $200?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $205?",
+          "condition_id": "0x9fd62d661119fe04494b876ea8d7567ee90d56f16e723d808d832257e4408772",
+          "tokens": [
+            {
+              "token_id": "267797693664329990988159741834927926327748937210854383456642068328578194240",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "38103130948449504685875577004555469411109500760638264999741399775007239302063",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.345,
+          "no_price": 0.655,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 622.953,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 205.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $205?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $210?",
+          "condition_id": "0x4ad605fc2a3e20efd687537856bc9c04e12d4fb84fdc839f206a927a334946a7",
+          "tokens": [
+            {
+              "token_id": "82830847188832474873841531821104826049750260976339441613461284836204222734652",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "12821054876639715145402314874268728831520026320294484246464934781249199385969",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.14,
+          "no_price": 0.86,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 2568.9168,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 210.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $210?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $215?",
+          "condition_id": "0xe1050c610dad52213063d79a23f461ef44f91fee1cae2d4810573ce3aa39d253",
+          "tokens": [
+            {
+              "token_id": "75542195660214357991899289649715631673779323960328076610543669057780924741719",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "62099911433929268808086756480329620668974090541907076034934381188420106972527",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.205,
+          "no_price": 0.795,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1805.1722,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 215.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $215?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $220?",
+          "condition_id": "0x599943274e761506082861a00539eadbed6a2fd1d96d3c835211ca420208fbf0",
+          "tokens": [
+            {
+              "token_id": "61732434915676238543336430090881269587639020700870495371815542398802296949471",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "59506073344037728514048133351116245362683388682408204986431311642286944545397",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.065,
+          "no_price": 0.935,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1451.6127,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 220.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $220?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $225?",
+          "condition_id": "0x4b1679c727527d1fcdd8efc0c40c990e618749425e0d812ac4645bd5b0460ed0",
+          "tokens": [
+            {
+              "token_id": "19466597313829263077546674168192560860966678171773995919688057082370531158315",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "65587506109136846519768628358587291194514446443729784795555395610464837534069",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.045,
+          "no_price": 0.955,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 50.0,
+          "liquidity": 2899.0423,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 225.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $225?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $170?",
+          "condition_id": "0xe6c68f9b2026b741b9f455fdb9d9685de3826b8554ef8e8d67fbbe614fdbe08b",
+          "tokens": [
+            {
+              "token_id": "77193653023061109291621376291742119732172340451166298638729379542222532113896",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "7631596631889462983639891158433182741052999857681692157002212306635017141615",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.965,
+          "no_price": 0.035,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 255.346688,
+          "liquidity": 1475.10763,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 170.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $170?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $175?",
+          "condition_id": "0xf6cfe2603d9b8b03795a37f673a35c6c7975a72539bd8937832ae26f04eee0e3",
+          "tokens": [
+            {
+              "token_id": "52779112091675320428082941834162762939860087366693166181993245885240518455557",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "24885392579150168027036921673782798096201060528897161089111042427373599923374",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.89,
+          "no_price": 0.11,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 143.408233,
+          "liquidity": 2637.4721,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 175.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $175?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $180?",
+          "condition_id": "0x758c262a060659934a2c3e3131d706270e3652852020cce567fd234ec1745736",
+          "tokens": [
+            {
+              "token_id": "66934899622574114464402942214302754393208793448951943835807175029669411951669",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "63025585133039719782573138658130163743205976912238595168273064895916483165344",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.885,
+          "no_price": 0.115,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 2429.2908,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 180.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $180?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $185?",
+          "condition_id": "0x77da797c4d509d1101d2c2341b5182e3c01966119245e7aad4ac205158376d6d",
+          "tokens": [
+            {
+              "token_id": "110281517363138329919110412739650212549677059994839190161589872830537053961127",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "19029902225139239217144119467222123438236558605065772772196647803793270001723",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.725,
+          "no_price": 0.275,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 7305.360237,
+          "liquidity": 1968.2418,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 185.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $185?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $190?",
+          "condition_id": "0x0f7e4dcd9cee592b57329f60b7a75e9fd2be36c3762949cc6d6785d45834675f",
+          "tokens": [
+            {
+              "token_id": "112319704806563735202803442245498216616681263776763912688685765559811038036120",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "107137630744963985133290215972151862104610965390826875722923303756533561484770",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.72,
+          "no_price": 0.28,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1007.5691,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 190.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $190?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $195?",
+          "condition_id": "0xbce0c157c423d94b1e5be3a6ae0adaf780ee508e7fc166ac2d60220c68aeafef",
+          "tokens": [
+            {
+              "token_id": "52619033665444207946366653424908518030829773144134221948412558314777888389573",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "72017047948782426307289514316845471672057258283545126007834435427752914356198",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.615,
+          "no_price": 0.385,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 788.3534,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 195.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $195?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will Amazon (AMZN) finish week of February 16 above $230?",
+          "condition_id": "0x95a0029e2f3a3177ae111941d4fb8e33b17335bf0d15f6a7ee334f726e14f1a0",
+          "tokens": [
+            {
+              "token_id": "81095350084576070440980742453055278593689902693957024684700393058859481396629",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "112930488851718356552462123334271713607973581065906309513679731436372704025408",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.019,
+          "no_price": 0.981,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 677.12,
+          "liquidity": 1723.11318,
+          "active": true,
+          "target_meta": {
+            "asset": null,
+            "target_price": 230.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will Amazon (AMZN) finish week of February 16 above $230?",
+            "parse_success": true
+          }
+        }
+      ],
+      "saved_at": "2026-02-14T18:49:12Z"
+    },
+    "asset_ticker": "AMZN",
+    "max_distance_pct": 15,
+    "last_used": "2026-02-15T08:06:58",
+    "created": "2026-02-14T19:49:12"
+  },
+  {
+    "id": "1ce870c4-ff1e-48da-81de-13a9aa2c0502",
+    "label": "nvda-above-on-february-20-2026",
+    "url": "https://polymarket.com/event/nvda-above-on-february-20-2026",
+    "iv_inputs": {
+      "0xef22c9248bd6bde1aea09a6e2f1665c9237ae52fb4bc44dbea0e173e5b0fde7e": 40.0,
+      "0x6d3a8ceb3aed4defcf2adf16821b0008549cd52e0864748e419fe6618af57eba": 36.0,
+      "0xcdfd4e1f3c2d8fe43d95646ca367dfb7109d42edc1d1bd85a1f34a3a9b4ff503": 41.1,
+      "0x2b6f8ec038dead4bc34f625c5fae737cd1375e9de4b71e7c454632c274dd23ff": 60.1,
+      "0xde5d2181fbbd37e2f5c12622c1c1fc05e01df00c65e87e155b72a655e15aef88": 55.0,
+      "0x8a9230d9688ba2767d63868e92c57c306638c5f2a622c44b7e7a1a23d20d19c7": 49.1,
+      "0x4bf8bb8494551f653e0fa5ea3203c32cbbd96160b7126ea808afd405e02fdbfa": 44.1,
+      "0x746c0413238f96ad3aee539eca7a8cd8556c70328b65dd18e513f6c093b79ebe": 34.1,
+      "0x401a0d7883ac3f79d41f99099c5538976f87e8d14bb5c50acd1e866e52d9bddc": 32.0,
+      "0xb6749854508a9798bd8f06e326501245123cfe8198c6c9f5f6419e3561f4b8b8": 32.0,
+      "0x8bb8f3eea065558fa41d2121a0163d53b0af01f7c3884558f5a08aae86c4c9b7": 47.0
+    },
+    "iv_by_strike": {
+      "160": 60.1,
+      "165": 55.0,
+      "170": 49.1,
+      "175": 44.1,
+      "180": 40.0,
+      "185": 34.1,
+      "190": 32.0,
+      "195": 32.0,
+      "200": 36.0,
+      "205": 41.1,
+      "210": 47.0
+    },
+    "gamma_snapshot": {
+      "event_title": "Will NVIDIA (NVDA) finish week of February 16 above___?",
+      "event_slug": "nvda-above-on-february-20-2026",
+      "raw_url": "https://polymarket.com/event/nvda-above-on-february-20-2026",
+      "parsed_url": {
+        "event_slug": "nvda-above-on-february-20-2026",
+        "market_slug": null,
+        "market_id": null,
+        "raw_url": "https://polymarket.com/event/nvda-above-on-february-20-2026"
+      },
+      "markets": [
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $155?",
+          "condition_id": "0x432546c01a9959daacd4e4c5e88782b4e4d488de3f154b641395cc9780ecb70c",
+          "tokens": [
+            {
+              "token_id": "48918159922906278478618693108238537980599511959724007527939595097704061893802",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "45404801119386794881906306904379911613687417420823977253630130348052148649343",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.969,
+          "no_price": 0.031,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 635.33,
+          "liquidity": 1943.9235,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 155.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $155?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $180?",
+          "condition_id": "0xef22c9248bd6bde1aea09a6e2f1665c9237ae52fb4bc44dbea0e173e5b0fde7e",
+          "tokens": [
+            {
+              "token_id": "38891633823800871436432524320617791492596983588246424930271004800315572989451",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "22143606877337259667507384247513507495436198294041590104659360337437089976252",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.5,
+          "no_price": 0.5,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 22.8116,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 180.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $180?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $200?",
+          "condition_id": "0x6d3a8ceb3aed4defcf2adf16821b0008549cd52e0864748e419fe6618af57eba",
+          "tokens": [
+            {
+              "token_id": "76870260246988975054914835318414153420076364847131561531192352495468155673402",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "15544158309285672453906220113781532472138097054839515318266198400881442666",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.235,
+          "no_price": 0.765,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1848.6118,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 200.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $200?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $205?",
+          "condition_id": "0xcdfd4e1f3c2d8fe43d95646ca367dfb7109d42edc1d1bd85a1f34a3a9b4ff503",
+          "tokens": [
+            {
+              "token_id": "88146593384231105961375092529142851641051407671375313732005465403643254964131",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "73727884579882363912264652144960237624835627737540182326309498031506579035826",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.175,
+          "no_price": 0.825,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 1739.1006,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 205.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $205?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $160?",
+          "condition_id": "0x2b6f8ec038dead4bc34f625c5fae737cd1375e9de4b71e7c454632c274dd23ff",
+          "tokens": [
+            {
+              "token_id": "112419353645294088318107810945821592923157474505954286182406824890478473966187",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "47007932542719260194715064299095661626847666228656111773242297270045322229499",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.89,
+          "no_price": 0.11,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 191.4929,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 160.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $160?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $165?",
+          "condition_id": "0xde5d2181fbbd37e2f5c12622c1c1fc05e01df00c65e87e155b72a655e15aef88",
+          "tokens": [
+            {
+              "token_id": "115510191541827125405565886019174301248098087335207988789627831174257090382123",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "33536500800182305124314000275020996120903555791457702377942218117259268698524",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.555,
+          "no_price": 0.445,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 135.7473,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 165.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $165?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $170?",
+          "condition_id": "0x8a9230d9688ba2767d63868e92c57c306638c5f2a622c44b7e7a1a23d20d19c7",
+          "tokens": [
+            {
+              "token_id": "115420643593974753525099432824031443638525353970886806423945626002789000553812",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "79791926837047801688252966530616186381883279960437789598649328618572431217071",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.56,
+          "no_price": 0.44,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 136.1005,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 170.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $170?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $175?",
+          "condition_id": "0x4bf8bb8494551f653e0fa5ea3203c32cbbd96160b7126ea808afd405e02fdbfa",
+          "tokens": [
+            {
+              "token_id": "13767814226830192109730786156742011814221442704658406747181861785230894442240",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "6899551035416060322758747978904423433827668089281049368323268960070792059553",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.505,
+          "no_price": 0.495,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 23.5362,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 175.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $175?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $185?",
+          "condition_id": "0x746c0413238f96ad3aee539eca7a8cd8556c70328b65dd18e513f6c093b79ebe",
+          "tokens": [
+            {
+              "token_id": "80829938789536054585509457258362526622440830749119970407832495363660263720906",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "109327233438725283897886469299937448124478310623865164937442841789114522562976",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.46,
+          "no_price": 0.54,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 79.0418,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 185.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $185?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $190?",
+          "condition_id": "0x401a0d7883ac3f79d41f99099c5538976f87e8d14bb5c50acd1e866e52d9bddc",
+          "tokens": [
+            {
+              "token_id": "16122437040189798598435598879033697555990649532759611594874885780502223232619",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "22208587756089085579908366925387772388093173554445194850108208682344386069055",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.495,
+          "no_price": 0.505,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 22.3417,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 190.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $190?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $195?",
+          "condition_id": "0xb6749854508a9798bd8f06e326501245123cfe8198c6c9f5f6419e3561f4b8b8",
+          "tokens": [
+            {
+              "token_id": "29761267223594022623285872295609544025311896235644159316537252846785478715145",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "39879792688107153276258765183021556207707443040902187661315997973338877471186",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.5,
+          "no_price": 0.5,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 0.0,
+          "liquidity": 20.9583,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 195.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $195?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $210?",
+          "condition_id": "0x8bb8f3eea065558fa41d2121a0163d53b0af01f7c3884558f5a08aae86c4c9b7",
+          "tokens": [
+            {
+              "token_id": "56731469549969828316126863503482210624574166325007307685072502354796307316597",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "83309545034914232708163428943285486564135412601370000931240432576936876699947",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.045,
+          "no_price": 0.955,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 330.534625,
+          "liquidity": 143.4241,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 210.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $210?",
+            "parse_success": true
+          }
+        },
+        {
+          "question": "Will NVIDIA (NVDA) finish week of February 16 above $215?",
+          "condition_id": "0x37ba4f68d5104efa29d26cdc4d9e375ee3fef8659b53c76313c36af96f220762",
+          "tokens": [
+            {
+              "token_id": "85132634270484092868197214342139782616626427361478518968871828631450180382839",
+              "outcome": "Yes"
+            },
+            {
+              "token_id": "34969700315917548238816875586813461334223460300039940308438867746100311742833",
+              "outcome": "No"
+            }
+          ],
+          "yes_price": 0.035,
+          "no_price": 0.965,
+          "end_date": "2026-02-20T21:00:00Z",
+          "volume": 665.11,
+          "liquidity": 1362.18467,
+          "active": true,
+          "target_meta": {
+            "asset": "NVDA",
+            "target_price": 215.0,
+            "target_upper": null,
+            "direction": "above",
+            "raw_question": "Will NVIDIA (NVDA) finish week of February 16 above $215?",
+            "parse_success": true
+          }
+        }
+      ],
+      "saved_at": "2026-02-14T16:13:55Z"
+    },
+    "asset_ticker": "NVDA",
+    "max_distance_pct": 15,
+    "last_used": "2026-02-14T19:52:32",
+    "created": "2026-02-14T17:13:55"
+  }
+]
